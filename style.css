@@ -1,0 +1,114 @@
+/* flera */
+body{
+    margin: 0;
+}
+#question_counter{
+    position: absolute;
+    left: 85vw;
+}
+#progress_bar_box{
+    width: 60vw;
+    height: 5vh;
+    margin-top: 1vh;
+    background-color: lightgrey;
+    border: 0.3vw solid grey;
+    border-radius: 0.3vw;
+    display: flex;
+    align-items: flex-start;
+
+}
+#progress_bar_green{
+    height: 5vh;
+    width: 30vw;
+    background-color: green;
+}
+.centered{
+    text-align: center;
+    display: block;
+}
+.center_content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+@media screen and (max-width: 300px) {
+    #question{
+    font-size: 9vw;
+}
+    .answer_container{
+    width: 100vw;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+    .answer_box{
+    width: 80vw;
+    height: 10vh;
+    background-color: grey;
+    margin-left: 10vw;
+    margin-right: 10vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: max(2vw, 2vh);
+}
+}
+@media screen and (min-width: 301px){
+    #question{
+    font-size: 4.5vw;
+}
+    .answer_container{
+    width: 100vw;
+    height: 45vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+    .answer_box{
+    width: 40vw;
+    height: 20vh;
+    background-color: grey;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: max(2vw, 2vh);
+}
+}
+
+/* index.html */
+#start_button{
+    text-decoration: none;
+    color: black;
+    font-size: 32px;
+    background-color: grey;
+}
+
+/* question.html */
+
+.end_box{
+    width: 100vw;
+    display: flex;
+    justify-content: flex-end;
+}
+#confirm_button{
+   margin-right: 5vw;
+
+}
+
+/* result.html */
+#retry_button{
+    font-size: max(5vw, 5vh);
+    background-color: grey;
+    border: 5px solid grey;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+#message{
+    font-size: max(5vw, 5vh);
+}

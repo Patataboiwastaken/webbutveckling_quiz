@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image" href="images.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz-Frågor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p id="question_counter">x/y</p>
+    <div class="center_content">
+        <div id="progress_bar_box">
+            <div id="progress_bar_green"></div>
+        </div>
+    </div>
+    <h1 id="question" class="centered">Fråga</h1>
+    <div class="answer_container">
+        <button onclick="change_answer(0)" id="answer1" class="answer_box">1</button>
+        <button onclick="change_answer(1)" id="answer2" class="answer_box">2</button>
+        <button onclick="change_answer(2)" id="answer3" class="answer_box">3</button>
+        <button onclick="change_answer(3)" id="answer4" class="answer_box">4</button>
+    </div>
+    
+    <div class="end_box">
+        <button onclick="continue_button()" id="confirm_button">Bekräfta val</button>
+    <script src="main.js"></script></div>
+    
+    
+</body>
+</html>
