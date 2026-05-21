@@ -1,4 +1,4 @@
-/* flera */
+/* exists on several html files */
 body{
     margin: 0;
 }
@@ -81,7 +81,7 @@ body{
 }
 }
 
-/* index.html */
+/* only index.html */
 #start_button{
     text-decoration: none;
     color: black;
@@ -89,7 +89,7 @@ body{
     background-color: grey;
 }
 
-/* question.html */
+/* only question.html */
 
 .end_box{
     width: 100vw;
@@ -101,13 +101,15 @@ body{
 
 }
 
-/* result.html */
+/* only result.html */
 #retry_button{
     font-size: max(5vw, 5vh);
     background-color: grey;
     border: 5px solid grey;
     border-radius: 5px;
     margin-top: 10px;
+    color: black;
+    text-decoration: none;
 }
 #message{
     font-size: max(5vw, 5vh);

@@ -4,7 +4,7 @@ let chosen_answer = null
 let answer_list = []
 
 function continue_button(){
-    //if an answer is selected
+    //if an answer is selected:
     if ( !(chosen_answer == null)) {
         //save answer
         answer_list.push(chosen_answer)
