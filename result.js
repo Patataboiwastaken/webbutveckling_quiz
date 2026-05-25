@@ -21,7 +21,7 @@ function create_elements(){
         container = document.querySelector(".answer_container:last-of-type")
         
         //create and add every answer into the container
-        for(y=1; ii<questions[i].length; y++){
+        for(y=1; y<questions[i].length; y++){
             const alternative = document.createElement("div")
             alternative.className = "answer_box"
             alternative.innerHTML = questions[i][y]
